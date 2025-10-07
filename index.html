@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Spotify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>🎵 Mini Spotify</h1>
+        </header>
+
+        <section id="upload">
+            <h2>Enviar nova música</h2>
+            <form id="formUpload" enctype="multipart/form-data">
+                <input type="text" name="Nome" placeholder="Título da música" required>
+                <input type="text" name="Artista" placeholder="Artista" required>
+                <input type="file" name="MusicaArquivo" accept=".mp3" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <main id="musicas">
+            <p>Carregando músicas...</p>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
